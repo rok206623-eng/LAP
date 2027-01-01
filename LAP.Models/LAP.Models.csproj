@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\LAP.Agent\LAP.Agent.csproj" />
+    <ProjectReference Include="..\LAP.Context\LAP.Context.csproj" />
+    <ProjectReference Include="..\LAP.Core\LAP.Core.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,11 @@
+{
+  "profiles": {
+    "LAP.Agent.CloudSmokeTest": {
+      "commandName": "Project"
+    },
+    "WSL": {
+      "commandName": "WSL2",
+      "distributionName": ""
+    }
+  }
+}

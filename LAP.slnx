@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/LAP.Storage/">
+    <Project Path="LAP.Storage/Storage.csproj" />
+  </Folder>
+  <Project Path="LAP.Agent.CloudSmokeTest/LAP.Agent.CloudSmokeTest.csproj" />
+  <Project Path="LAP.Agent.LocalSmokeTest/LAP.Agent.LocalSmokeTest.csproj" />
+  <Project Path="LAP.Agent/LAP.Agent.csproj" />
+  <Project Path="LAP.APP/LAP.App.csproj" />
+  <Project Path="LAP.Context.Tests/LAP.Context.Tests.csproj" Id="4c25ce0d-8027-422a-b0db-6fd50c958a9e" />
+  <Project Path="LAP.Context/LAP.Context.csproj" />
+  <Project Path="LAP.Core/LAP.Core.csproj" />
+  <Project Path="LAP.Models/LAP.Models.csproj" />
+  <Project Path="LAP.Storage.Tests/LAP.Storage.Tests.csproj" />
+</Solution>

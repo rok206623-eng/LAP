@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="LAP.Agent.LocalSmokeTest/LAP.Agent.LocalSmokeTest.csproj" />
+  <Project Path="LAP.Agent/LAP.Agent.csproj" />
+  <Project Path="LAP.Models/LAP.Models.csproj" />
+  <Project Path="LAP.Context/LAP.Context.csproj" />
+  <Project Path="LAP.Core/LAP.Core.csproj" />
+</Solution>
