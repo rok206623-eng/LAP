@@ -6,6 +6,17 @@ LAP brings local AI inference, conversations, AI agents, image generation and mu
 
 The project is built around local execution and user control. Cloud AI is available as an optional compatibility mode, not a requirement.
 
+## Screenshots
+
+### Chat
+![LAP Chat](docs/images/chat.png)
+
+### Image and Music Generation
+![LAP Generation](docs/images/image-generation.png)
+
+### Settings
+![LAP Settings](docs/images/settings.png)
+
 ## Features
 
 ### 💬 Chat
